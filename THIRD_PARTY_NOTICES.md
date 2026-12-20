@@ -1,4 +1,4 @@
-# Third-party notices for ReCoDiT v1.3.1
+# Third-party notices for ReCoDiT v1.3.2
 
 The [MIT license](LICENSE.md) covers the contributors’ own code to the extent they hold the relevant rights. Each external resource keeps its own terms. Obtain the datasets, model sources and checkpoints from their providers. Preserve applicable notices, attribution and modification histories. Downloads and outputs produced when running these programs are separate from this release.
 
@@ -18,3 +18,7 @@ Article Figures 2 and 3 use crops with overlays of [Muang Khua: boat over the ri
 [DINO source](https://github.com/IDEA-Research/DINO/blob/d84a491d41898b3befd8294d1cf2614661fc0953/LICENSE) and [RT-DETR source](https://raw.githubusercontent.com/lyuwenyu/RT-DETR/0e359ab8821311d31108c3956111bf261a556056/LICENSE) carry Apache 2.0 at the pinned revisions. Check file-level exceptions, notices, dependencies and local changes, including the two CUDA substitutions and torchvision compatibility layer. The reconstruction scripts retrieve third-party code and weights separately. Check their provenance and terms before use. No grant covering the specific DINO 0011/0033 or RT-DETR R18/R34 checkpoints, BDD adaptations or historical detector outputs is represented. Upstream model code terms do not establish those rights.
 
 Python, NumPy, SciPy, Matplotlib, Pillow, PyTorch, torchvision, pycocotools and the remaining dependencies are obtained under their own terms. Review all pinned versions and transitive notices if bundling. The submission uses Elsevier CAS class/style and bibliography files and embedded fonts. Check template and font permissions independently. No project license overrides those terms.
+
+## Additional study code
+
+The Cascade-DETR driver uses an external [SysCV snapshot](https://github.com/SysCV/cascade-detr/tree/709ee71eba5014aa5a76cc70563f15cc418983dc) and [checkpoint](https://huggingface.co/mqye/cascade-detr/tree/5ad9ac3238e3d7afdd43e10790c117e6454e54b0). The snapshot reviewed had no top-level license file. Individual files include Microsoft and Facebook notices. Check permission before use and retain all applicable terms. The driver loads the external model, reads its argument parser and uses a separately compiled DINO operator. Neither the upstream code nor the weights are bundled. The project license does not grant rights to external inputs or derived records.

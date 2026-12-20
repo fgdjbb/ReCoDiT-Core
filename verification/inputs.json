@@ -1,0 +1,19 @@
+{
+  "base_sha256": "ff49342010795e9af779e1189673682b77353f631f7af178f438a216f454de42",
+  "coco": {
+    "annotations_trainval2017.zip": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "val2017.zip": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05"
+  },
+  "ev2": {
+    "Assets/EV1_FROZEN_SPLITS.csv": "c4cd83090a10e69e6b929ff6b5fa6eaa7acdd2f672751c81e630065347777f6a",
+    "EV2_FROZEN_SPLITS.csv": "2d063883b298ef19a0860af6df86be12758ec31a471474bf7cd2769e810f9540",
+    "Models/DINO_0011.pth": "0bcd6b0c33d60ed33461ce6f02ce5797a819c7c02eb7e15b76adfb6df307955a",
+    "Models/DINO_0033.pth": "dca4f546e27803b2b6670b24c4f1de7805d747ff3d55b6b09e9dda72e4bb941b",
+    "Models/R18.pth": "3ba8b5c909c9a1c4f21e96d0a7251ab1a485093955ca327d0061fef8d33c66f0",
+    "Models/R34.pth": "fb167e502ce47ad6959bfd691225c0ddf318f7c346ae419dc1ca4c218764b578"
+  },
+  "cascade": {
+    "work/repositories/T07.zip": "f6b95efd0892dff9b297ca9a91bbd1fe511d4dcee71bb1dc8106c62e81ffa401",
+    "work/qr/coco.pth": "fbb8748c1d5f7480034ba1a009da39033eee0a2b82cc49b763107de3c38e8932"
+  }
+}

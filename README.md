@@ -1,10 +1,23 @@
-# ReCoDiT v1.3.1
+# ReCoDiT v1.3.2
 
-**Certified Object-Conditioned Ordinal Score Transfer in Detection Transformers**
+**ReCoDiT: Object-Level Ordinal Diagnostics with Conditional AP Guarantees for Detection Transformers**
 
 ReCoDiT checks whether an AP comparison at fixed candidate boxes holds across a specified family of reference batches. It computes bounds on admission and greedy matching, then propagates them to classwise average precision.
 
-[Download the versioned code](https://github.com/fgdjbb/ReCoDiT-Core/releases/tag/v1.3.1) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Download the versioned code](https://github.com/fgdjbb/ReCoDiT-Core/releases/tag/v1.3.2) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+## Reproducing the intervention studies
+
+The [experiment guide](REPRODUCTION.md) lists the input files, command order, resource requirements and checks for each study. Use a fresh writable copy for generated files.
+
+| Study | Entry points |
+|---|---|
+| Cascade-DETR | study/scripts/qr_eval.py, qr_repeat.py, qr_scope.py |
+| DINO and RT-DETR classifier swaps | study/scripts/modules.py, bridge.py |
+| Co-optimal Bicycle assignments | study/scripts/association.py, pair_ties.py, bike.py |
+| Exhaustive replay | EV2/Code/large.py, large_verify.py, study/scripts/million.py |
+
+The [offline checker](verification/check_inputs.py) expects the pinned [v1.3.1 ZIP](https://github.com/fgdjbb/ReCoDiT-Core/releases/tag/v1.3.1) as its baseline. Use the checksum files below for v1.3.2. The new drivers passed import checks. The experiments were not rerun for this release.
 
 ## Scope and verification
 
@@ -36,7 +49,7 @@ mkdir ../synthetic
 python core_tests.py ../synthetic
 ~~~
 
-Expect 23 unit tests and 26 input checks. The latter command runs a subset of tests and a two-image fixture with three legal choices and exact AP bounds. This establishes basic behavior only. Some v1.3.1 modules reference other modes of the original full distribution. The historical fitted, ledgers and paper table workflows are outside this subset.
+Expect 23 unit tests and 26 input checks. The latter command runs a subset of tests and a two-image fixture with three legal choices and exact AP bounds. This establishes basic behavior only. Some v1.3.2 modules reference other modes of the original full distribution. The historical fitted, ledgers and paper table workflows are outside this subset.
 
 ## COCO reconstruction
 
