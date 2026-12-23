@@ -1,0 +1,2625 @@
+cat,K,arm,pairs,m,primary,point,truth,num_pass,z,S,opposite,sample20,Exact-local,Exact-local+1,Hybrid,Hybrid+1,Full,Full+1,Fast-G,Fast-G+1
+Car,100,SS,11,0.0,1,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.05,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.1,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.15,0,A,M,669,17,0+1,0.12434807230613593,A,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.2,0,A,M,619,1,0,0.17652742751227432,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.25,1,R,M,460,5,4,0.30093205998965167,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.3,0,R,M,333,5,4,0.30093205998965167,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.35,0,R,M,156,16,15,0.3702721143347269,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.4,0,R,M,61,71,4+5,0.4101174906179365,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.45,0,R,M,7,478,4+5+7,0.4630940439865458,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.5,1,R,M,1,540,5+6+15,0.5076879682804326,U,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.55,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.6,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.65,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,100,SS,11,0.7,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,0.75,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,0.8,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,0.85,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,0.9,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,0.95,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,1.0,1,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,100,SS,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SS,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,SX,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XS,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Car,100,XX,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,100,XX,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,0.0,1,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.05,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.1,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.15,0,A,M,668,17,0+1,0.12386036212909239,A,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.2,0,A,M,619,1,0,0.1760397173352308,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.25,1,R,M,459,5,4,0.30044434981260815,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.3,0,R,M,329,5,4,0.30044434981260815,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.35,0,R,M,156,16,15,0.3697844041576834,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.4,0,R,M,61,71,4+5,0.40962978044089293,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.45,0,R,M,7,478,4+5+7,0.4626063338095023,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.5,1,R,M,1,540,5+6+15,0.5072002581033891,U,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.55,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.6,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.65,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Car,20,SS,11,0.7,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,0.75,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,0.8,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,0.85,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,0.9,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,0.95,0,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,1.0,1,R,R,0,,,,R,U,R,U,R,U,R,U,R
+Car,20,SS,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SS,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,SX,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XS,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Car,20,XX,11,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.0,1,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.05,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.1,0,A,M,692,52,2+9,0.09919093012416581,A,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.15,0,R,M,337,4,3,0.1567576024653562,U,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.2,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.25,1,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.3,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,100,SS,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SS,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,SX,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.0,1,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,100,XS,82,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XS,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Person,100,XX,82,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Person,100,XX,82,0.1,0,A,M,686,3,2,0.09549338293099563,A,U,U,U,U,U,U,U,U
+Person,100,XX,82,0.15,0,R,M,14,166,0+3+6,0.15374048151265907,R,U,U,U,U,U,U,U,U
+Person,100,XX,82,0.2,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,100,XX,82,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,100,XX,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.0,1,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.05,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.1,0,A,M,693,58,2+15,0.09851226907973983,A,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.15,0,R,M,349,4,3,0.157715345554813,U,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.2,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.25,1,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.3,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,SS,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SS,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,SX,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.0,1,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Person,20,XS,82,0.05,0,R,M,162,4,3,0.0566199084236042,U,U,U,U,U,U,U,U,U
+Person,20,XS,82,0.1,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,XS,82,0.15,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,XS,82,0.2,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,XS,82,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XS,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Person,20,XX,82,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Person,20,XX,82,0.1,0,A,M,688,3,2,0.0971978695720412,A,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.15,0,R,M,587,1,0,0.15162105205833826,U,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.2,0,R,M,455,4,3,0.2489668433488912,U,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.25,1,R,M,184,19,0+3,0.25478175056737196,U,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.3,0,R,M,1,440,3+6+15,0.31500866928054727,R,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.35,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Person,20,XX,82,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Person,20,XX,82,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,SS,13,0.3,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Chair,100,SS,13,0.35,0,A,M,679,25,0+9,0.33657740962585464,A,U,U,U,U,U,U,U,U
+Chair,100,SS,13,0.4,0,A,M,254,1,0,0.37597489626223096,U,U,U,U,U,U,U,U,U
+Chair,100,SS,13,0.45,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Chair,100,SS,13,0.5,1,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Chair,100,SS,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SS,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,SX,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XS,13,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,100,XS,13,1.8,0,A,M,606,10,9,1.7888783854730954,U,U,U,U,U,U,U,U,U
+Chair,100,XS,13,1.85,0,R,M,204,4,3,1.8500190955313878,U,U,U,U,U,U,U,U,U
+Chair,100,XS,13,1.9,0,R,M,76,14,13,1.9092693234914233,U,U,U,U,U,U,U,U,U
+Chair,100,XS,13,1.95,0,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Chair,100,XS,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,100,XX,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,SS,13,0.35,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Chair,20,SS,13,0.4,0,A,M,558,10,9,0.39069472302237035,U,U,U,U,U,U,U,U,U
+Chair,20,SS,13,0.45,0,R,M,64,11,10,0.45539494183238843,U,U,U,U,U,U,U,U,U
+Chair,20,SS,13,0.5,1,R,R,0,,,,R,U,U,U,U,U,U,U,U
+Chair,20,SS,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SS,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,SX,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XS,13,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Chair,20,XS,13,1.85,0,A,A,697,,,,A,U,U,U,U,U,U,U,U
+Chair,20,XS,13,1.9,0,A,M,570,10,9,1.878365947033411,U,U,U,U,U,U,U,U,U
+Chair,20,XS,13,1.95,0,R,M,125,14,13,1.9986023260010648,U,U,U,U,U,U,U,U,U
+Chair,20,XS,13,2.0,0,R,M,9,124,10+13,2.0064555432110214,R,U,U,U,U,U,U,U,U
+Chair,20,XX,13,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Chair,20,XX,13,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,SS,1,0.4,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.45,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.5,1,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.55,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.6,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.65,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.7,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.75,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.8,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.85,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,100,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,100,XS,1,1.9,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,100,XS,1,1.95,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,100,XS,1,2.0,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,100,XX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,100,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,SS,1,0.4,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.45,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.5,1,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.55,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.6,0,A,M,591,8,7,0.3747143945163747,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.65,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.7,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.75,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.8,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.85,0,R,M,106,9,8,0.8856885688568857,U,U,U,U,U,U,U,U,U
+Bicycle,20,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bicycle,20,XS,1,1.9,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,20,XS,1,1.95,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,20,XS,1,2.0,0,A,M,591,8,7,1.8679110749271213,U,U,U,U,U,U,U,U,U
+Bicycle,20,XX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bicycle,20,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XS,1,0.45,0,R,M,131,7,6,0.45087819369380916,U,U,U,U,U,U,U,U,U
+Bus,100,XS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,100,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,100,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bus,20,XS,1,0.4,0,A,M,530,4,3,0.3950786906820658,U,U,U,U,U,U,U,U,U
+Bus,20,XS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bus,20,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XS,1,0.75,0,A,M,696,342,2+3+13,0.7486694681967565,A,U,U,U,U,U,U,U,U
+Truck,100,XS,1,0.8,0,A,M,473,3,2,0.7642924590672721,U,U,U,U,U,U,U,U,U
+Truck,100,XS,1,0.85,0,R,M,79,8,7,0.881777166721711,U,U,U,U,U,U,U,U,U
+Truck,100,XS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,100,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,100,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XS,1,0.75,0,A,M,519,3,2,0.7491745949481466,U,U,U,U,U,U,U,U,U
+Truck,20,XS,1,0.8,0,R,M,272,1,0,0.8044089645389519,U,U,U,U,U,U,U,U,U
+Truck,20,XS,1,0.85,0,R,M,79,8,7,0.8666593026025856,U,U,U,U,U,U,U,U,U
+Truck,20,XS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Truck,20,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Truck,20,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SS,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,SX,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,100,XS,2,0.3,0,R,M,227,2,1,0.33111640028147526,U,U,U,U,U,U,U,U,U
+Bottle,100,XS,2,0.35,0,R,M,15,43,1+13,0.40336611812217293,R,U,U,U,U,U,U,U,U
+Bottle,100,XS,2,0.4,0,R,M,15,43,1+13,0.40336611812217293,R,U,U,U,U,U,U,U,U
+Bottle,100,XS,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XS,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,100,XX,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SS,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,SX,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,20,XS,2,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,20,XS,2,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,20,XS,2,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,20,XS,2,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Bottle,20,XS,2,0.25,1,R,M,227,2,1,0.27432181080049284,U,U,U,U,U,U,U,U,U
+Bottle,20,XS,2,0.3,0,R,M,15,43,1+13,0.35191869715193885,R,U,U,U,U,U,U,U,U
+Bottle,20,XS,2,0.35,0,R,M,15,43,1+13,0.35191869715193885,R,U,U,U,U,U,U,U,U
+Bottle,20,XS,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XS,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Bottle,20,XX,2,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,100,XS,1,1.65,0,A,M,657,77,4+11,1.629931927522448,A,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.7,0,A,M,657,77,4+11,1.629931927522448,A,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.75,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.8,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.85,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.9,0,A,M,350,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,100,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.0,1,R,M,272,1,0,0.000990858288282816,U,U,U,U,U,U,U,U,U
+Dining table,100,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,100,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,SX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XS,1,0.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.25,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.5,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.65,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.7,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.75,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.8,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.85,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.9,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,0.95,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.0,1,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.05,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.1,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.15,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.2,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.25,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.3,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.35,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.4,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.45,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.5,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.55,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.6,0,A,A,697,,,,A,A,A,A,A,A,A,A,A
+Dining table,20,XS,1,1.65,0,A,M,657,77,4+11,1.629931927522448,A,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.7,0,A,M,657,77,4+11,1.629931927522448,A,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.75,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.8,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.85,0,A,M,417,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.9,0,A,M,350,5,4,1.7128967457434006,U,U,U,U,U,U,U,U,U
+Dining table,20,XS,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XS,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.0,1,R,M,272,1,0,0.000990858288282816,U,U,U,U,U,U,U,U,U
+Dining table,20,XX,1,0.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.25,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.5,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,0.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.0,1,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.05,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.1,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.15,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.2,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.25,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.3,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.35,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.4,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.45,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.5,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.55,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.6,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.65,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.7,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.75,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.8,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.85,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.9,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,1.95,0,R,R,0,,,,R,R,R,R,R,R,R,R,R
+Dining table,20,XX,1,2.0,0,R,R,0,,,,R,R,R,R,R,R,R,R,R

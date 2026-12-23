@@ -1,0 +1,53 @@
+group,path,units,result,detail
+cascade,qr/arms.csv,64,data,"ignored timing/resource columns replay_s,setup_s"
+cascade,qr/bounds.csv,256,data,"ignored timing/resource columns build_parent_s,extra_s"
+cascade,qr/classes.csv,1,exact,
+cascade,qr/contrasts.csv,1,exact,
+cascade,qr/grid.csv,1,exact,
+cascade,qr/native.csv,2,data,"ignored timing/resource columns eval_s,group_setup,inference,post"
+cascade,qr/panels.csv,10,data,ignored timing/resource columns prep_s
+cascade,qr/selections.csv,1,exact,
+cascade,qr_next/arms.csv,48,data,"ignored timing/resource columns replay_s,setup_s"
+cascade,qr_next/bounds.csv,192,data,"ignored timing/resource columns build_parent_s,extra_s"
+cascade,qr_next/classes.csv,1,exact,
+cascade,qr_next/contrasts.csv,1,exact,
+cascade,qr_next/grid.csv,1,exact,
+cascade,qr_next/independent.csv,48,data,ignored timing/resource columns sec
+cascade,qr_next/native.csv,2,data,"ignored timing/resource columns eval_s,group_setup,inference,post"
+cascade,qr_next/panels.csv,10,data,ignored timing/resource columns prep_s
+cascade,qr_next/same_box.csv,697,data,ignored timing/resource columns sec
+cascade,qr_next/selections.csv,1,exact,
+cascade,qr_repeat/classes.csv,1,exact,
+cascade,qr_repeat/independent.csv,64,data,ignored timing/resource columns sec
+cascade,qr_repeat/native.csv,2,data,"ignored timing/resource columns eval_s,group_setup,inference,post"
+cascade,qr_repeat/same_box.csv,697,data,ignored timing/resource columns sec
+cascade,qr_scope/change.csv,1,exact,
+cascade,qr_scope/classes.csv,1,exact,
+cascade,qr_scope/native.csv,2,data,"ignored timing/resource columns eval_s,group_setup,inference,post"
+cascade,qr_scope/scope.csv,1,exact,
+cascade,qr_next_scope/change.csv,1,exact,
+cascade,qr_next_scope/classes.csv,1,exact,
+cascade,qr_next_scope/native.csv,2,data,"ignored timing/resource columns eval_s,group_setup,inference,post"
+cascade,qr_next_scope/scope.csv,1,exact,
+cascade,qr/pairs.csv,1,exact,
+cascade,qr/trajectory.csv.gz,44608,data,ignored timing/resource columns 
+cascade,qr_next/pairs.csv,1,exact,
+cascade,qr_next/trajectory.csv.gz,33456,data,ignored timing/resource columns 
+bicycle,assignment.csv,1,data,ignored timing/resource columns seconds
+bicycle,assignment_ties.csv,1,data,ignored timing/resource columns 
+bicycle,bike/0.csv,233,data,ignored timing/resource columns seconds
+bicycle,bike/1.csv,232,data,ignored timing/resource columns seconds
+bicycle,bike/2.csv,232,data,ignored timing/resource columns seconds
+bicycle,bike/edges.csv,1,exact,
+bicycle,bike/summary.csv,2,data,ignored timing/resource columns wall_sum
+bicycle,tie_effects.csv,8,data,ignored timing/resource columns 
+modules,bridge_DINO.csv,1,exact,
+modules,bridge_RT.csv,1,exact,
+modules,bridge_native_DINO.csv,1,exact,
+modules,bridge_native_RT.csv,1,exact,
+modules,mini_all.csv,1,exact,
+modules,mini_conditional.csv,1,exact,
+modules,modules_DINO_256.csv,9,roundoff,"ignored timing/resource columns forward_post_s,official_s,total_s_at_row max absolute AP difference 1.4210854715202004e-14"
+modules,modules_RT_256.csv,8,data,"ignored timing/resource columns forward_post_s,official_s,total_s_at_row"
+modules,modules_class_DINO_256.csv,1,exact,
+modules,modules_class_RT_256.csv,1,exact,

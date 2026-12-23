@@ -1,0 +1,23 @@
+family,category,arm,domain,K,method,peak_rss_kib,input_s,solve_s,decided,scope
+DINO,Car,SS,697,100,Exact-local,5884292,47.78068118914962,66.77564105018973,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Hybrid,5884312,47.57505606114864,65.30856724455953,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Fast-G,5885088,48.75141329318285,63.31511824205518,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Full,5885548,47.56562766432762,64.02308832854033,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Intersection,5884384,47.28206925839186,66.69639059528708,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Combined,5885892,47.39271863177419,64.546988543123,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Fixed,3394884,47.61647433787584,0.9005985073745251,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Sample-5,3393384,47.185926117002964,1.109179064631462,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Sample-10,3391656,48.57464498654008,1.2916450276970863,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Sample-20,3392452,48.117349207401276,1.795864563435316,4,isolated process from frozen outputs
+DINO,Car,SS,697,100,Enumeration,3459580,47.180812764912844,31.190042909234762,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Exact-local,2044596,13.75631183385849,23.855820670723915,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Hybrid,2044108,13.73049819841981,24.72321841865778,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Fast-G,2045992,13.660352807492018,23.858482528477907,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Full,2043328,13.67114870250225,23.41212599352002,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Intersection,2094892,13.728876251727343,24.449941400438547,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Combined,2170348,13.778234116733074,25.611866503953934,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Fixed,1261120,13.94844912737608,0.4516010768711567,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Sample-5,1265008,13.86057772114873,0.5743126980960369,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Sample-10,1261788,13.755228757858276,0.6913019306957722,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Sample-20,1262844,13.577365547418594,0.9115975573658943,4,isolated process from frozen outputs
+RT,Car,SS,697,100,Enumeration,1324776,13.604356609284878,18.622852202504873,4,isolated process from frozen outputs

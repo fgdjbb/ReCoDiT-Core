@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software version when using the implementation or results and credit the upstream providers."
+type: software
+authors:
+  - name: "ReCoDiT contributors"
+title: "ReCoDiT-Core"
+version: "1.4.0"
+repository-code: "https://github.com/fgdjbb/ReCoDiT-Core"
+url: "https://github.com/fgdjbb/ReCoDiT-Core/releases/tag/v1.4.0"

@@ -1,0 +1,2 @@
+family,panel,category,K,domain,choices,enumerated,arm,image,component,z1,z2,changed,tp_changed,reversed_pairs
+DINO,val,Chair,100,697,697,1,SX,480122,1102,0,64,1 146,1 146,"[(np.int64(146), np.int64(1))]"

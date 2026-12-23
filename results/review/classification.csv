@@ -1,0 +1,52 @@
+group,draw,need,title,edition,version_sha256,prior43,match,uniform_original
+main,R01,U0,RA-CLIP: Retrieval Augmented Contrastive Language-Image Pre-Training,CVPR2023,a84897b106ba2d97984ae5d7f89e87d045128c9ae5c2b0c02a3a56a1477bce75,0,R,未见
+main,R02,U1,Fractal Calibration for Long-tailed Object Detection,CVPR2025,87cd3955e4e80bb3aa8132b1173a6e70d89e0d4f0ac6bb050362a11087ed2393,1,R,未见
+main,R03,U1,Reg-PTQ: Regression-specialized Post-training Quantization for Fully Quantized Object Detector,CVPR2024,9252ef150d4e03ef163eb55ebddf2b2f81208cc927fad9b0c567aceeb7863125,0,R,未见
+main,R04,X,Calibrated RGB-D Salient Object Detection,CVPR2021,53ee29a96b808929656230c93232f95055a9b4954bf7bd4ff9a8aaa3f51579e0,0,R,不适用
+main,R05,U1,Distribution Alignment: A Unified Framework for Long-Tail Visual Recognition,CVPR2021,e30b6d57aaa30f9359f85af5263d6c3a7a64c76d1ea3488a3eee87b6ba1241ab,1,RS,未见
+main,R06,U1,Beyond Classification: Definition and Density-Based Estimation of Calibration in Object Detection,WACV2024,d8c4c4419a302f56c5d5aab51312bef2043a9b50a6f8c7731387bb4b847bdf74,1,R,未见
+main,R07,U0,CMD: A Cross Mechanism Domain Adaptation Dataset for 3D Object Detection,ECCV2024,15e64c3873048f83c12787e273a2038e47394ec4dc11e69a47b1b62a20efef9b,0,R,未见
+main,R08,U1,Detecting Everything in the Open World: Towards Universal Object Detection,CVPR2023,a4f7001c1567a279e5142dc42836c5018cc22a3212c2583168eae2069b00cc20,1,R,未见
+main,R09,U1,Do We Still Need Non-Maximum Suppression? Accurate Confidence Estimates and Implicit Duplication Modeling With IoU-Aware Calibration,WACV2024,e38381f8332999b6ad9eb9bbfc4b7aafbc5a7057c79b7462159efa51bfa357de,1,RS,未见
+main,R10,U1,No More Sibling Rivalry: Debiasing Human-Object Interaction Detection,ICCV2025,ee970f4a6a0b48efc8c16733eec8086ef97c870e3ad4b13ac06413c4719745c4,0,RQ,未见
+main,O01,U2,Towards Fair and Comprehensive Comparisons for Image-Based 3D Object Detection,ICCV2023,567077f510538b415d0084accfa289962229744a319fbb717938936ec536e358,0,O,未见
+main,O02,U0,Learning To Exploit the Sequence-Specific Prior Knowledge for Image Processing Pipelines Optimization,CVPR2023,2a1531c0362c838cc570b7ea4cba217ccc776a804558d0f2373b62f6b57293d6,0,O,未见
+main,O03,X,Constructing Ophthalmic MLLM for Positioning-diagnosis Collaboration Through Clinical Cognitive Chain Reasoning,ICCV2025,15e1f65aabc400b885120f0c324ee5760aa02ad3e13bbddf6df1267bed5c539a,0,O,不适用
+main,O04,U0,CeyMo: See More on Roads - A Novel Benchmark Dataset for Road Marking Detection,WACV2022,31a334e244d2598419795bf5aac0014400f022d056bc629b31300ea69771b34f,0,O,未见
+main,O05,U1,A Dual Weighting Label Assignment Scheme for Object Detection,CVPR2022,545df20765720177e8277b8cc923e580b79626f061554ca0839ccb68968c1331,0,O,未见
+main,O06,X,Ground-Truth or DAER: Selective Re-Query of Secondary Information,ICCV2021,bbd100e528579dc7113cbfb4a88f00abca48fe38bf8e13676917c8f6317cbf79,0,O,不适用
+main,O07,U0,Objectron: A Large Scale Dataset of Object-Centric Videos in the Wild With Pose Annotations,CVPR2021,0f9e8c4a9149e51763e385184c327e646ba1cbe56ecbe1604fc35f3c81cdfa10,0,O,未见
+main,O08,X,Detecting and Grounding Multi-Modal Media Manipulation,CVPR2023,e2159d7e9961cad01a32322463a679a98610a95b4514dc5188b25d1b58e2c2df,0,O,不适用
+main,O09,U0,Exploring Endogenous Shift for Cross-Domain Detection: A Large-Scale Benchmark and Perturbation Suppression Network,CVPR2022,a60513b94e525a4b9e53d817f42864928d06e7ed8bb6c25bd861c56de34cba35,0,O,未见
+main,O10,X,Knowledge-Augmented Contrastive Learning for Abnormality Classification and Localization in Chest X-Rays With Radiomics Using a Feedback Loop,WACV2022,b140f899b923d775d01898b50131c1b5a31a4c8c7eef3a1c720569746a791e74,0,O,不适用
+main,S01,U1,Revisiting Domain-Adaptive Object Detection in Adverse Weather by the Generation and Composition of High-Quality Pseudo-Labels,ECCV2024,4f2b7f6a3f449a4f53b9f698e3a684576a2c77d88b36757f4644e0d9f9cafcc5,0,S,未见
+main,S02,X,GPV-Pose: Category-Level Object Pose Estimation via Geometry-Guided Point-Wise Voting,CVPR2022,ddc29d5374c269779b45e0af948a41ead53ed3f9b298aa1b58c64a0e9ed1f8a3,0,S,不适用
+main,S03,U1,MixTeacher: Mining Promising Labels With Mixed Scale Teacher for Semi-Supervised Object Detection,CVPR2023,654115b07fc324d652fe4d6ab07b0aebd5842d7ad4155b48e74f24d213b53209,0,S,未见
+main,S04,U0,Phantom Sponges: Exploiting Non-Maximum Suppression To Attack Deep Object Detectors,WACV2023,13524acd706ab0717fafd321eb200d9fc2c1bfea17d8d00603d27136c910faeb,0,S,未见
+main,S05,U0,ETran: Energy-Based Transferability Estimation,ICCV2023,b0abc94f4692d7364f8ba0a36717f2d73ca29f29bf5b7b9dcce349bd2bd6170a,0,S,未见
+main,S06,U2,VarifocalNet: An IoU-Aware Dense Object Detector,CVPR2021,df7f99d072b6fe441d33090d96da2093d2299ef8bf28385a96eae7ba8f99f6e0,1,S,未见
+main,S07,U1,2PCNet: Two-Phase Consistency Training for Day-to-Night Unsupervised Domain Adaptive Object Detection,CVPR2023,0001202be2b2d1473df668c4316e6835f98eea2a703c2feccf5143e3ac64d5fe,0,S,未见
+main,S08,U1,Entropy-Based Active Learning for Object Detection With Progressive Diversity Constraint,CVPR2022,64830be0664a4386c993ae7eba92ac07eab85350743e9e3841382dc8b977d2df,0,S,未见
+main,S09,U1,Ambiguity-Resistant Semi-Supervised Learning for Dense Object Detection,CVPR2023,552dfd7d1cccf4c35140963c52fbd5e100837013ac485e5453416ce338449bb8,1,S,未见
+main,S10,U0,"JRDB-Act: A Large-Scale Dataset for Spatio-Temporal Action, Social Group and Activity Detection",CVPR2022,b761f7e4e10beb294538746b35e96a6171dcac76d462c0786ed76328ad4968b9,0,S,未见
+main,Q01,X,Augmenting Moment Retrieval: Zero-Dependency Two-Stage Learning,ICCV2025,9fbbd0d55378fee4cd64b24c02e23242ade82a3c66b46a675a768d48babd117c,0,Q,不适用
+main,Q02,U1,Points As Queries: Weakly Semi-Supervised Object Detection by Points,CVPR2021,e506992123a0dd7d72abe1e70a6b7e4ef8476f583a522a3ee13836fea80756d8,0,Q,未见
+main,Q03,U1,Fast Convergence of DETR With Spatially Modulated Co-Attention,ICCV2021,b5ccbee195d3ec692f85e89ec5c4ee3dca1d647f8eb0b06b1971307f1c50d658,0,Q,未见
+main,Q04,U1,MTTrans: Cross-Domain Object Detection with Mean Teacher Transformer,ECCV2022,59e2acc97b53af71676ef703748b72262450958155c038a228155a9ae9be47b8,0,Q,未见
+main,Q05,X,SAT-HMR: Real-Time Multi-Person 3D Mesh Estimation via Scale-Adaptive Tokens,CVPR2025,37ecb7e0d7cc89f7d99b4f4994ff9e8b4930def03c7d734b27676f0197643988,0,Q,不适用
+main,Q06,X,G^3-LQ: Marrying Hyperbolic Alignment with Explicit Semantic-Geometric Modeling for 3D Visual Grounding,CVPR2024,f2ff3882355ee3658a53f3b24a41c875fd073c6902a01034683291ecb5a25ae7,0,Q,不适用
+main,Q07,U1,RT-DETRv3: Real-Time End-to-End Object Detection with Hierarchical Dense Positive Supervision,WACV2025,b124e09be2fa56a397cd715167355a3f2568089b8e6d13145e2686e1ed2091fc,0,Q,未见
+main,Q08,X,Boosting Point-Supervised Temporal Action Localization through Integrating Query Reformation and Optimal Transport,CVPR2025,2a43719e90addc9df487d9d3a8b6069b872218252c6dcb7224f26afc3b3d2141,0,Q,不适用
+main,Q09,U1,3DPPE: 3D Point Positional Encoding for Transformer-based Multi-Camera 3D Object Detection,ICCV2023,f1a3efe1d4c7319bd8da3d72b89cfdb05ad38c4ae12b4680aa57af362024118b,0,Q,未见
+main,Q10,U1,DN-DETR: Accelerate DETR Training by Introducing Query DeNoising,CVPR2022,f22b21dc2368b1738b1ac5ded9327876925f3fee9366d77b6d79c2b4a3ac4fc9,0,Q,未见
+target,T01,U1,DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection,定向，见 PDF 版本,2cda48e74a49e3552aedbf61bc6436767ed3867cb710bbd2b79e48624fd66126,,,未见
+target,T02,U1,DETRs Beat YOLOs on Real-time Object Detection,定向，见 PDF 版本,6458894ad18097be73bb9c6c4a7c9621960f2185df58923e179c6fa23ad94388,,,未见
+target,T03,U1,MoCaE: Mixture of Calibrated Experts Significantly Improves Object Detection,定向，见 PDF 版本,4384b9d3c5c9f0836d57750081102d2fc0b0ac00b61296b1ca2e1d92b51b8de7,,,未见
+target,T04,U2,TIDE: A General Toolbox for Identifying Object Detection Errors,定向，见 PDF 版本,32c48d5e34973caf6d496ffa0a1e8f70a2303c8c831a9c53d98ef47521d63d8d,,,未见
+target,T05,U1,Rank-DETR for High Quality Object Detection,定向，见 PDF 版本,74946322518bab325469b98d7d0328fe5619883f2b36823abecf3412756b4c66,,,未见
+target,T06,U1,"On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines",定向，见 PDF 版本,0fc33fd164511ad6ef2f2459d2ffc772f32823c570d7fe6425eb457ebf293edf,,,未见
+target,T07,U2,Cascade-DETR: Delving into High-Quality Universal Object Detection,定向，见 PDF 版本,fef01be75d7e56252b55b2ed068d9b4c248790bd314a418b23ffa210e972ea65,,,未见
+target,T08,U0,Optimal Correction Cost for Object Detection Evaluation,定向，见 PDF 版本,9a37e8b803eafbc33d239b81a6ff9bb856f05caba0d414e42c1073f9c289f8d5,,,未见
+target,T09,U1,Confidence Calibration for Object Detection and Segmentation,定向，见 PDF 版本,84fb6f33a7c460e02350a4cd6bd0bbd223e9e2417237e8587c61691e7955a40b,,,未见
+target,T10,U0,Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction,ECCV2024,845a90f7b801f0be777125d6dfbb24c07f52b7e3a361f7cd19f9d904a496ab5e,,,未见
+target,T11,U1,End-to-End Object Detection with Transformers,定向，见 PDF 版本,d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d,,,未见

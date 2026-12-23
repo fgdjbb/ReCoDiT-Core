@@ -1,0 +1,2 @@
+model,images,classes,AP,AP50,AP75,APs,APm,APl,queries,joint_top,maxDets,detections,outside_coco,forward_new_s,new_including_train,val_reused,EV1_reused_end_to_end_s,eval_s,rss_kib
+R18,5000,80,46.400899613420016,63.719925940527474,50.27329441192009,28.38102119790869,49.66970819626736,62.88742015236769,300,300,1/10/100,1500000,0,51.32168444246054,5456,0,0,62.72309435531497,3311988

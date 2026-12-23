@@ -14,19 +14,22 @@ def check(file, expected):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('release', type=Path, help='Manually attached v1.3.1 ZIP')
+    parser.add_argument('release', nargs='?', type=Path, help='Manually attached v1.3.1 ZIP')
     parser.add_argument('--coco', type=Path, help='COCO 2017 ZIP directory')
     parser.add_argument('--ev2', type=Path, help='Reconstructed EV2 directory')
     parser.add_argument('--cascade', type=Path, help='Study working directory')
     parser.add_argument('--shards', action='store_true', help='Check local shard file hashes only')
     opts = parser.parse_args()
     pins = json.loads(Path(__file__).with_name('inputs.json').read_text())
-    check(opts.release, pins['base_sha256'])
-    with ZipFile(opts.release) as release:
-        for entry in release.read('SHA256SUMS.txt').decode().splitlines():
-            expected, path = entry.split('  ', 1)
-            if hashlib.sha256(release.read(path)).hexdigest() != expected:
-                raise SystemExit(f'Bad member: {path}')
+    if opts.release:
+        check(opts.release, pins['base_sha256'])
+        with ZipFile(opts.release) as release:
+            for entry in release.read('SHA256SUMS.txt').decode().splitlines():
+                expected, path = entry.split('  ', 1)
+                if hashlib.sha256(release.read(path)).hexdigest() != expected:
+                    raise SystemExit(f'Bad member: {path}')
+    elif not any((opts.coco,opts.ev2,opts.cascade)):
+        parser.error('Choose inputs to check')
     for root, group in [(opts.coco,'coco'),(opts.ev2,'ev2'),(opts.cascade,'cascade')]:
         if root:
             for name, expected in pins[group].items():

@@ -1,0 +1,2 @@
+panel,category,images,negative,gt,eligible,cut,pairs,participating,retention,candidates,s,retained_s,s_iou_A,s_iou_B,s_delta,s_absolute,s_competitors,x,retained_x,x_iou_A,x_iou_B,x_delta,x_absolute,x_competitors,unlinked,no_opposite,assignment_conflict,caliper
+challenge,Person,327,82,1809,1750,0.011123470522803115,490,171,0.56,294300,869,0.5638665132336018,0.8767282020244677,0.8822079474852071,-0.0002973825792831037,0.0018592086445256633,5.1,881,0.5561861520998865,0.8736326574021492,0.8793581888464579,-0.06309731901659439,0.22029238836802797,6.504081632653061,59,109,332,329

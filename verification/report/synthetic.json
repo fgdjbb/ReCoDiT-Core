@@ -1,0 +1,1 @@
+{"rank": [[3, 4], [0, 1]], "batches": [[[2, 2], [2, 0]], [[1, 2], [0, 0]]], "origins": [[false, false], [false, true]], "overlaps": [[[0.8], [0.0]], [[], []]], "cap": 1, "budget": 1, "enumerated": [[], [0], [1]], "ap": ["35", "35", "35"], "leaf_hull": ["35", "35"]}

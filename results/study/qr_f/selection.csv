@@ -1,0 +1,33 @@
+key,cat,K,stay,emptyR,emptyF,different,disjoint,lossR,lossF
+qr,Bicycle,20,0,XS,XS,0,0,0,0
+qr,Bicycle,20,1,XS,XS,0,0,0,0
+qr,Bicycle,100,0,XS,XS,0,0,0,0
+qr,Bicycle,100,1,XS,XS,0,0,0,0
+qr,Bottle,20,0,XS,XS,0,0,0,0
+qr,Bottle,20,1,XS,XS,0,0,0,0
+qr,Bottle,100,0,XS,XS,0,0,0,0
+qr,Bottle,100,1,XS,XS,0,0,0,0
+qr,Bus,20,0,XS,XS,0,0,0,0
+qr,Bus,20,1,XS,XS,0,0,0,0
+qr,Bus,100,0,XS,XS,0,0,0,0
+qr,Bus,100,1,XS,XS,0,0,0,0
+qr,Chair,20,0,XS,XS,0,0,0,0
+qr,Chair,20,1,XS,XS,0,0,0,0
+qr,Chair,100,0,XS,XS,0,0,0,0
+qr,Chair,100,1,XS,XS,0,0,0,0
+qr,Dining table,20,0,XS,XS,0,0,0,0
+qr,Dining table,20,1,XS,XS,0,0,0,0
+qr,Dining table,100,0,XS,XS,0,0,0,0
+qr,Dining table,100,1,XS,XS,0,0,0,0
+qr,Person,20,0,XX,XX,0,0,84,84
+qr,Person,20,1,XX,XX,0,0,84,84
+qr,Person,100,0,SS,SS,0,0,32,32
+qr,Person,100,1,SS,SS,0,0,32,32
+qr,Truck,20,0,XS,XS,0,0,0,0
+qr,Truck,20,1,XS,XS,0,0,0,0
+qr,Truck,100,0,XS,XS,0,0,0,0
+qr,Truck,100,1,XS,XS,0,0,0,0
+qr,Car,20,0,SS,SS,0,0,0,0
+qr,Car,20,1,SS,SS,0,0,0,0
+qr,Car,100,0,SS,SS,0,0,0,0
+qr,Car,100,1,SS,SS,0,0,0,0
